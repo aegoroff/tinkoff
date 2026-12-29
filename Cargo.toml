@@ -27,7 +27,7 @@ prost-types = "0.14.6"
 tonic = { version = "0.14.9", features = ["tls-ring"] }
 
 [target.'cfg(target_os = "linux")'.dependencies]
-mimalloc = "0.1.52"
+mimalloc = "3.7.3"
 
 [dev-dependencies]
 rstest = "0.29.0"
